@@ -1,0 +1,9 @@
+C:\Corso Csharp\API13Aprcarmine 20.04\API13Apr\obj\Release\net8.0\API13Apr.csproj.AssemblyReference.cache
+C:\Corso Csharp\API13Aprcarmine 20.04\API13Apr\obj\Release\net8.0\rpswa.dswa.cache.json
+C:\Corso Csharp\API13Aprcarmine 20.04\API13Apr\obj\Release\net8.0\API13Apr.GeneratedMSBuildEditorConfig.editorconfig
+C:\Corso Csharp\API13Aprcarmine 20.04\API13Apr\obj\Release\net8.0\API13Apr.AssemblyInfoInputs.cache
+C:\Corso Csharp\API13Aprcarmine 20.04\API13Apr\obj\Release\net8.0\API13Apr.AssemblyInfo.cs
+C:\Corso Csharp\API13Aprcarmine 20.04\API13Apr\obj\Release\net8.0\API13Apr.csproj.CoreCompileInputs.cache
+C:\Corso Csharp\API13Aprcarmine 20.04\API13Apr\obj\Release\net8.0\API13Apr.MvcApplicationPartsAssemblyInfo.cs
+C:\Corso Csharp\API13Aprcarmine 20.04\API13Apr\obj\Release\net8.0\API13Apr.MvcApplicationPartsAssemblyInfo.cache
+C:\Corso Csharp\API13Aprcarmine 20.04\API13Apr\obj\Release\net8.0\API13Apr.sourcelink.json
